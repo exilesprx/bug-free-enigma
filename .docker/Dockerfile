@@ -1,4 +1,4 @@
-FROM debian:bookworm-20261104-slim AS build
+FROM debian:bookworm-20261123-slim AS build
 
 ARG VERSION=
 
